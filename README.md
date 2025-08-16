@@ -14,9 +14,9 @@ Seguridad:
 - Se usan sentencias preparadas (PDO) para prevenir inyección SQL.
 
 Instrucciones rápidas:
-1. Copia la carpeta `api` a tu servidor web (por ejemplo, /var/www/html/riesgo_api_php/api)
-2. Edita `api/config.php` con tus credenciales de MySQL.
-3. Ejecuta el SQL en `sql/init.sql` para crear la base de datos y tabla.
+1. se Copia la carpeta `api` a el servidor web (por ejemplo, /var/www/html/riesgo_api_php/api)
+2. se edita `api/config.php` con las credenciales de MySQL.
+3. se ejecuta el SQL en `sql/init.sql` para crear la base de datos y tabla.
    mysql -u root -p < sql/init.sql
 4. Prueba:
    curl -X POST -H "Content-Type: application/json" -d '{"username":"test","password":"12345"}' http://tu-servidor/api/register.php
